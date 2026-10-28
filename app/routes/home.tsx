@@ -226,8 +226,8 @@ export default function Home({ loaderData }: Route.ComponentProps) {
             <span>średnia ocen par i klientów firmowych</span>
           </div>
           <div className="bst soak d1">
-            <b>40+</b>
-            <span>portretów gości w jeden wieczór eventowy</span>
+            <b>do 30 ilustracji</b>
+            <span>malowanych na żywo, a do tego dodatkowe ilustracje malowane w pracowni z wysyłką do Was</span>
           </div>
           <div className="bst soak d2">
             <b>tej samej nocy</b>

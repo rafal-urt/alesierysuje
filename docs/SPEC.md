@@ -73,7 +73,7 @@ Faza 2: upload zdjęcia (GCS, walidacja rozdzielczości po stronie klienta), Str
 Odwzoruj sekcja po sekcji z prototypu:
 - **Homepage**: hero typograficzne (fraza "na żywo" wypełniona dryfującą akwarelą - background-clip:text), licznik wolnych sobót, marquee fraz, 3 "drzwi" (Wesela/Eventy/Portrety), pas realizacji, ciemny pas liczb, 3 kroki, manifest "Czym jest live painting" (tekst SEO z linkami wewnętrznymi), 6 prawdziwych opinii z Wesele z klasą, FAQ x3, banner CTA.
 - **Wesela**: 3 pakiety z cenami (3 900 / 5 900 / 8 900), notka o bezpłatnym zapytaniu, proces x4, FAQ x4, banner.
-- **Eventy**: statystyki (40+ portretów, 120 osób, 48 h), brief 5 pól → kolekcja briefs + mail.
+- **Eventy**: statystyki (do 30 ilustracji na żywo + dodatkowe z pracowni, 120 osób, 48 h), brief 5 pól → kolekcja briefs + mail.
 - **Cennik**: 3 tabele (wesela, eventy, portrety) - ceny ciągnięte z globals, żeby nie rozjeżdżały się z resztą serwisu.
 - **Realizacje**: pozioma ściana galerii z ramami, lightbox z CTA; dane z works.
 - **O mnie**: historia + podpis "Aleksandra Sienica" fontem odręcznym.
