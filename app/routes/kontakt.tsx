@@ -5,6 +5,7 @@ import { Link } from "react-router";
 import { WatercolorStain } from "~/components/WatercolorStain";
 import { getDb } from "~/lib/payload.server";
 import { sendMail } from "~/lib/email.server";
+import { normalizePhone, PHONE_ERROR } from "~/lib/phone";
 import { clientIp, rateLimit } from "~/lib/rateLimit.server";
 import { pageMeta, breadcrumbJsonLd, SITE_URL } from "~/lib/seo";
 import { track } from "~/lib/track";
@@ -34,6 +35,7 @@ export async function action({ request }: Route.ActionArgs) {
 
   const names = String(form.get("names") ?? "").trim();
   const email = String(form.get("email") ?? "").trim();
+  const phone = normalizePhone(String(form.get("phone") ?? ""));
   const message = String(form.get("message") ?? "").trim();
   // wejście z przycisku pakietu niesie rodzaj wydarzenia i pakiet - trafiają do zapytania w panelu
   const typ = String(form.get("typ") ?? "");
@@ -44,13 +46,14 @@ export async function action({ request }: Route.ActionArgs) {
   if (!names) return { error: "Podaj swoje imię.", field: "names" };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
     return { error: "Podaj poprawny adres e-mail.", field: "email" };
+  if (!phone) return { error: PHONE_ERROR, field: "phone" };
   if (message.length < 10)
     return { error: "Napisz kilka słów więcej - minimum 10 znaków.", field: "message" };
 
   const db = await getDb();
   await db.create({
     collection: "inquiries",
-    data: { names, email, eventType,
+    data: { names, email, phone, eventType,
       status: "nowe",
       details: `Wiadomość z /kontakt${pakietLabel ? ` (pakiet ${pakietLabel})` : ""}:\n${message}`,
     },
@@ -66,6 +69,7 @@ export async function action({ request }: Route.ActionArgs) {
           "Nowa wiadomość z formularza kontaktowego alesierysuje.pl",
           "",
           `Od: ${names} <${email}>`,
+          `Telefon: ${phone}`,
           ...(pakietLabel ? [`Pakiet: ${pakietLabel}`] : []),
           "",
           message,
@@ -199,6 +203,22 @@ export default function Kontakt() {
                     aria-invalid={err?.field === "email" || undefined}
                   />
                   {err?.field === "email" && (
+                    <p className="field-error" role="alert">
+                      {err.error}
+                    </p>
+                  )}
+                  <label htmlFor="k-phone">Telefon</label>
+                  <input
+                    id="k-phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="np. 600 100 200"
+                    autoComplete="tel"
+                    inputMode="tel"
+                    required
+                    aria-invalid={err?.field === "phone" || undefined}
+                  />
+                  {err?.field === "phone" && (
                     <p className="field-error" role="alert">
                       {err.error}
                     </p>

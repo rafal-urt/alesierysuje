@@ -9,7 +9,7 @@ export const Inquiries: CollectionConfig = {
   },
   admin: {
     useAsTitle: "names",
-    defaultColumns: ["names", "eventDate", "eventType", "status"],
+    defaultColumns: ["names", "phone", "eventDate", "eventType", "status"],
   },
   defaultSort: "-createdAt",
   fields: [
@@ -23,6 +23,8 @@ export const Inquiries: CollectionConfig = {
     },
     { name: "names", type: "text", label: "Imiona", required: true },
     { name: "email", type: "email", label: "E-mail", required: true },
+    // niewymagane w bazie: starsze zapytania nie mają numeru; formularze wymagają go od 16.11.2026
+    { name: "phone", type: "text", label: "Telefon" },
     { name: "city", type: "text", label: "Miejscowość" },
     {
       name: "eventType",

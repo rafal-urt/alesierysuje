@@ -3,6 +3,7 @@ import { WatercolorStain } from "~/components/WatercolorStain";
 import { PortraitConfigurator } from "~/components/PortraitConfigurator";
 import { getDb } from "~/lib/payload.server";
 import { sendMail } from "~/lib/email.server";
+import { normalizePhone, PHONE_ERROR_PLURAL } from "~/lib/phone";
 import { clientIp, rateLimit } from "~/lib/rateLimit.server";
 import { pageMeta, breadcrumbJsonLd, SITE_URL, WZK_PROFILE_URL } from "~/lib/seo";
 import { JsonLd } from "~/components/JsonLd";
@@ -48,10 +49,12 @@ export async function action({ request }: Route.ActionArgs) {
 
   const names = String(form.get("names") ?? "").trim();
   const email = String(form.get("email") ?? "").trim();
+  const phone = normalizePhone(String(form.get("phone") ?? ""));
   const details = String(form.get("details") ?? "").trim();
 
   if (!names) return { error: "Podajcie imię i nazwisko." };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: "Podajcie poprawny adres e-mail." };
+  if (!phone) return { error: PHONE_ERROR_PLURAL };
   if (!details) return { error: "Brak konfiguracji portretu - odświeżcie stronę." };
 
   // zdjecia referencyjne (opcjonalne, kilka) - trafiaja jako zalaczniki maila;
@@ -76,6 +79,7 @@ export async function action({ request }: Route.ActionArgs) {
     data: {
       names,
       email,
+      phone,
       eventType: "portret",
       status: "nowe",
       details: attachments.length
@@ -95,6 +99,7 @@ export async function action({ request }: Route.ActionArgs) {
           "",
           `Zamawia: ${names}`,
           `E-mail: ${email}`,
+          `Telefon: ${phone}`,
           `Konfiguracja: ${details}`,
           attachments.length
             ? `Zdjęcia referencyjne (${attachments.length}): ${attachments.map((a) => a.filename).join(", ")} - w załącznikach`

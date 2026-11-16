@@ -7,6 +7,7 @@ import { getDb } from "~/lib/payload.server";
 import { getTakenDates, getCalendarEnd } from "~/lib/availability.server";
 import { plFullDate, todayWarsaw } from "~/lib/dates";
 import { sendMail } from "~/lib/email.server";
+import { normalizePhone, PHONE_ERROR_PLURAL } from "~/lib/phone";
 import { clientIp, rateLimit } from "~/lib/rateLimit.server";
 import { pageMeta, breadcrumbJsonLd } from "~/lib/seo";
 import { track } from "~/lib/track";
@@ -83,6 +84,7 @@ export async function action({ request }: Route.ActionArgs): Promise<ActionResul
   const date = String(form.get("date") ?? "").slice(0, 10);
   const names = String(form.get("names") ?? "").trim();
   const email = String(form.get("email") ?? "").trim();
+  const phone = normalizePhone(String(form.get("phone") ?? ""));
   const city = String(form.get("city") ?? "").trim();
   const eventType = String(form.get("eventType") ?? "wesele");
   const guestsRaw = String(form.get("guests") ?? "").trim();
@@ -103,6 +105,7 @@ export async function action({ request }: Route.ActionArgs): Promise<ActionResul
   if (!city) return { error: "Podajcie miejscowość wydarzenia.", field: "city" };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))
     return { error: "Podajcie poprawny adres e-mail.", field: "email" };
+  if (!phone) return { error: PHONE_ERROR_PLURAL, field: "phone" };
 
   const today = todayWarsaw();
   const end = await getCalendarEnd();
@@ -118,6 +121,7 @@ export async function action({ request }: Route.ActionArgs): Promise<ActionResul
       eventDate: date,
       names,
       email,
+      phone,
       city,
       eventType: eventType as "wesele",
       guests,
@@ -147,6 +151,7 @@ export async function action({ request }: Route.ActionArgs): Promise<ActionResul
           `Data: ${dateLabel}`,
           `Imiona: ${names}`,
           `E-mail: ${email}`,
+          `Telefon: ${phone}`,
           `Miejscowość: ${city || "-"}`,
           `Rodzaj: ${typeLabel}`,
           ...(company ? [`Firma: ${company}`] : []),
@@ -463,6 +468,22 @@ export default function Terminy({ loaderData }: Route.ComponentProps) {
                         aria-invalid={serverError?.field === "email" || undefined}
                       />
                       {serverError?.field === "email" && (
+                        <p className="field-error" role="alert">
+                          {serverError.error}
+                        </p>
+                      )}
+                      <label htmlFor="bk-phone">Telefon</label>
+                      <input
+                        id="bk-phone"
+                        name="phone"
+                        type="tel"
+                        placeholder="np. 600 100 200"
+                        autoComplete="tel"
+                        inputMode="tel"
+                        required
+                        aria-invalid={serverError?.field === "phone" || undefined}
+                      />
+                      {serverError?.field === "phone" && (
                         <p className="field-error" role="alert">
                           {serverError.error}
                         </p>

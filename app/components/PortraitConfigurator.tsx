@@ -200,6 +200,16 @@ export function PortraitConfigurator({ prices }: { prices: PortraitPrices }) {
                 inputMode="email"
                 required
               />
+              <label htmlFor="pc-phone">Telefon</label>
+              <input
+                id="pc-phone"
+                name="phone"
+                type="tel"
+                placeholder="np. 600 100 200"
+                autoComplete="tel"
+                inputMode="tel"
+                required
+              />
               <label htmlFor="pc-photo">
                 Zdjęcia referencyjne <span className="optional">(opcjonalnie)</span>
               </label>

@@ -145,6 +145,16 @@ export function IllustrationConfigurator() {
                 inputMode="email"
                 required
               />
+              <label htmlFor="ic-phone">Telefon</label>
+              <input
+                id="ic-phone"
+                name="phone"
+                type="tel"
+                placeholder="np. 600 100 200"
+                autoComplete="tel"
+                inputMode="tel"
+                required
+              />
               <label htmlFor="ic-photo">
                 Zdjęcie <span className="optional">(opcjonalnie)</span>
               </label>

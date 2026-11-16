@@ -2926,7 +2926,8 @@ footer {
   margin: 16px 0 6px;
 }
 .pcform input[type="text"],
-.pcform input[type="email"] {
+.pcform input[type="email"],
+.pcform input[type="tel"] {
   width: 100%;
   padding: 12px 14px;
   border: 1px solid var(--color-line);

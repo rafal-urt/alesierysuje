@@ -253,6 +253,7 @@ export interface Inquiry {
   eventDate?: string | null;
   names: string;
   email: string;
+  phone?: string | null;
   city?: string | null;
   eventType: 'wesele' | 'event-firmowy' | 'urodziny-jubileusz' | 'portret' | 'ilustracja' | 'inne';
   guests?: number | null;
@@ -496,6 +497,7 @@ export interface InquiriesSelect<T extends boolean = true> {
   eventDate?: T;
   names?: T;
   email?: T;
+  phone?: T;
   city?: T;
   eventType?: T;
   guests?: T;
