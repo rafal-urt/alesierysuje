@@ -114,7 +114,7 @@ export default function Cennik({ loaderData }: Route.ComponentProps) {
                 </tr>
               </tbody>
             </table>
-            <div className="note">Faktura VAT, umowa, wycena briefu w 48 h.</div>
+            <div className="note">Faktura, umowa, wycena briefu w 48 h.</div>
           </div>
           <div className="pt-sec soak d2">
             <h2>Portrety na zamówienie ze zdjęcia</h2>

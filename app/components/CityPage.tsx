@@ -194,7 +194,7 @@ export function CityPage({ city, data }: { city: City; data: CityPageData }) {
             <h2>Live art na eventach {city.inCity.replace(/^w /, "")}</h2>
             <p>
               Gale, premiery, integracje i konferencje - portrety gości na papierze przygotowanym
-              pod branding wydarzenia. Pakiety eventowe od {formatZl(eventFrom)}, faktura VAT i
+              pod branding wydarzenia. Pakiety eventowe od {formatZl(eventFrom)}, faktura i
               umowa w standardzie.
             </p>
           </div>

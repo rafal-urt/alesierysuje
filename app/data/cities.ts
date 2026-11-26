@@ -53,7 +53,7 @@ export const CITIES: City[] = [
       },
       {
         q: "Maluje Pani też na eventach firmowych w Warszawie?",
-        a: "Tak - gale, premiery, imprezy integracyjne i konferencje. Papier przygotowuję pod branding wydarzenia, a rozliczenie jest na fakturę VAT. Szczegóły i pakiety eventowe znajdziecie na stronie eventów.",
+        a: "Tak - gale, premiery, imprezy integracyjne i konferencje. Papier przygotowuję pod branding wydarzenia, a rozliczenie jest na fakturę. Szczegóły i pakiety eventowe znajdziecie na stronie eventów.",
       },
       {
         q: "Ile ilustracji powstanie podczas warszawskiego wesela?",
@@ -103,7 +103,7 @@ export const CITIES: City[] = [
       },
       {
         q: "A eventy firmowe w Trójmieście?",
-        a: "Jak najbardziej - konferencje, gale i imprezy firmowe, także wielodniowe. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę VAT. Pakiety eventowe są na osobnej stronie.",
+        a: "Jak najbardziej - konferencje, gale i imprezy firmowe, także wielodniowe. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę. Pakiety eventowe są na osobnej stronie.",
       },
     ],
     ogImage: "/og/trojmiasto.png",
@@ -121,7 +121,7 @@ export const CITIES: City[] = [
       "Akwarelowe portrety gości malowane w trakcie przyjęcia - od 20 do 60 ilustracji z jednego wieczoru. Do Poznania i Wielkopolski przyjeżdżam z całym kącikiem live art: sztalugą, farbami i papierem 300 g.",
     intro: [
       "Wielkopolskie wesela mają dwa żywioły: eleganckie sale w samym Poznaniu i folwarki, dworki oraz stodoły rozsiane wokół miasta - od Kórnika po Puszczykowo. Akwarela odnajduje się w obu. W miejskich wnętrzach portrety gości dołączają do dopracowanej oprawy wieczoru, a w plenerowych przyjęciach pod miastem kącik live art staje się tym miejscem, wokół którego kręcą się goście między ogniskiem a parkietem.",
-      "Poznań to też miasto targów i biznesu - maluję na galach, konferencjach i wieczorach towarzyszących wydarzeniom targowym, z papierem przygotowanym pod branding i rozliczeniem na fakturę VAT. A mechanika jest wszędzie ta sama: goście podchodzą tylko na szybkie zdjęcie, wracają do rozmów, a podpisane ilustracje odbierają z ekspozycji przed końcem wieczoru. Koszt dojazdu do Wielkopolski podaję z góry przy potwierdzaniu terminu.",
+      "Poznań to też miasto targów i biznesu - maluję na galach, konferencjach i wieczorach towarzyszących wydarzeniom targowym, z papierem przygotowanym pod branding i rozliczeniem na fakturę. A mechanika jest wszędzie ta sama: goście podchodzą tylko na szybkie zdjęcie, wracają do rozmów, a podpisane ilustracje odbierają z ekspozycji przed końcem wieczoru. Koszt dojazdu do Wielkopolski podaję z góry przy potwierdzaniu terminu.",
     ],
     areas:
       "Poznań i Wielkopolska: Kórnik · Puszczykowo · Śrem · Gniezno · Leszno - dojazd wyceniany z góry przy potwierdzeniu terminu",
@@ -137,7 +137,7 @@ export const CITIES: City[] = [
       },
       {
         q: "Czy maluje Pani na eventach przy targach w Poznaniu?",
-        a: "Tak - gale, konferencje i wieczory towarzyszące wydarzeniom targowym, także kilkudniowe. Papier przygotowuję pod branding wydarzenia, a rozliczenie jest na fakturę VAT. Pakiety eventowe znajdziecie na osobnej stronie.",
+        a: "Tak - gale, konferencje i wieczory towarzyszące wydarzeniom targowym, także kilkudniowe. Papier przygotowuję pod branding wydarzenia, a rozliczenie jest na fakturę. Pakiety eventowe znajdziecie na osobnej stronie.",
       },
       {
         q: "Ile portretów powstanie na weselu w Poznaniu?",
@@ -163,7 +163,7 @@ export const CITIES: City[] = [
       "Akwarelowe portrety gości malowane w trakcie przyjęcia - od 20 do 60 ilustracji z jednego wieczoru. Kraków ma wnętrza, które same proszą się o akwarelę - od kamienic przy Rynku po dworki Małopolski.",
     intro: [
       "Zabytkowa kamienica na Kazimierzu, klimatyczna piwnica ze sklepieniami, dworek pod Krakowem albo sala z widokiem na góry - małopolskie wesela wybierają miejsca z charakterem, a taki charakter świetnie wchodzi na papier. Kącik live art ustawiam nawet w kameralnych, zabytkowych wnętrzach: stolik i sztaluga zajmują około 2 × 2 metrów, więc mieszczą się tam, gdzie fotobudka nie ma szans.",
-      "Coraz częściej pary ciągną też z Krakowa wyżej - na wesela w Beskidach i na Podhalu, gdzie w tle ilustracji zamiast sali pojawia się panorama gór. Sam wieczór wygląda wszędzie tak samo: żadnego pozowania, tylko szybkie zdjęcie w kąciku i powrót do zabawy, a gotowe, podpisane portrety goście zabierają ze sobą. Maluję też na krakowskich eventach firmowych - od gal po konferencje, na fakturę VAT. Dojazd do Małopolski wyceniam z góry przy potwierdzeniu terminu.",
+      "Coraz częściej pary ciągną też z Krakowa wyżej - na wesela w Beskidach i na Podhalu, gdzie w tle ilustracji zamiast sali pojawia się panorama gór. Sam wieczór wygląda wszędzie tak samo: żadnego pozowania, tylko szybkie zdjęcie w kąciku i powrót do zabawy, a gotowe, podpisane portrety goście zabierają ze sobą. Maluję też na krakowskich eventach firmowych - od gal po konferencje, na fakturę. Dojazd do Małopolski wyceniam z góry przy potwierdzeniu terminu.",
     ],
     areas:
       "Kraków i Małopolska: Wieliczka · Niepołomice · Beskidy · Podhale i Zakopane - dojazd wyceniany z góry przy potwierdzeniu terminu",
@@ -187,7 +187,7 @@ export const CITIES: City[] = [
       },
       {
         q: "A eventy firmowe w Krakowie?",
-        a: "Jak najbardziej - gale, konferencje i imprezy firmowe w krakowskich hotelach i postindustrialnych przestrzeniach. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę VAT.",
+        a: "Jak najbardziej - gale, konferencje i imprezy firmowe w krakowskich hotelach i postindustrialnych przestrzeniach. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę.",
       },
     ],
     ogImage: "/og/krakow.png",
@@ -205,7 +205,7 @@ export const CITIES: City[] = [
       "Akwarelowe portrety gości malowane w trakcie przyjęcia - od 20 do 60 ilustracji z jednego wieczoru. Z mojej warszawskiej pracowni do Łodzi jest niecałe półtorej godziny, więc dojazd kosztuje niewiele.",
     intro: [
       "Łódzkie wesela i eventy mają scenografię, o jakiej inne miasta mogą pomarzyć: surową cegłę dawnych fabryk, lofty z wysokimi oknami, podwórka przy Piotrkowskiej. Miękka akwarela na tym tle robi podwójne wrażenie - portrety gości powstają w kąciku live art, który w industrialnym wnętrzu wygląda jak mała pracownia artystki przeniesiona wprost na przyjęcie.",
-      "Jest też argument praktyczny: Łódź to najbliższy mojej pracowni duży ośrodek poza Mazowszem, więc koszt dojazdu jest symboliczny, a logistyka - najprostsza z możliwych. Łatwiej tu też o termin z krótszym wyprzedzeniem, bo dojazd nie wymaga noclegu. Sam wieczór działa jak wszędzie: szybkie zdjęcie zamiast pozowania, 10 - 15 minut na portret i podpisane ilustracje do odebrania z ekspozycji. Firmy zapraszają mnie też na łódzkie gale i imprezy integracyjne - z papierem pod branding i fakturą VAT.",
+      "Jest też argument praktyczny: Łódź to najbliższy mojej pracowni duży ośrodek poza Mazowszem, więc koszt dojazdu jest symboliczny, a logistyka - najprostsza z możliwych. Łatwiej tu też o termin z krótszym wyprzedzeniem, bo dojazd nie wymaga noclegu. Sam wieczór działa jak wszędzie: szybkie zdjęcie zamiast pozowania, 10 - 15 minut na portret i podpisane ilustracje do odebrania z ekspozycji. Firmy zapraszają mnie też na łódzkie gale i imprezy integracyjne - z papierem pod branding i fakturą.",
     ],
     areas:
       "Łódź i województwo łódzkie: Pabianice · Zgierz · Uniejów · Spała - najniższy koszt dojazdu poza Mazowszem",
@@ -229,7 +229,7 @@ export const CITIES: City[] = [
       },
       {
         q: "Czy robi Pani też eventy firmowe w Łodzi?",
-        a: "Tak - gale, integracje i konferencje, także w postindustrialnych przestrzeniach, z których Łódź słynie. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę VAT.",
+        a: "Tak - gale, integracje i konferencje, także w postindustrialnych przestrzeniach, z których Łódź słynie. Papier przygotowuję pod branding wydarzenia, rozliczenie na fakturę.",
       },
     ],
     ogImage: "/og/lodz.png",

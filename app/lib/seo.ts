@@ -78,7 +78,6 @@ export function localBusinessJsonLd() {
     areaServed: "PL",
     priceRange: "490 - 11500 PLN",
     taxID: "1133135946",
-    vatID: "PL1133135946",
     founder: { "@type": "Person", name: "Aleksandra Sienica" },
     sameAs: [INSTAGRAM_URL, WZK_PROFILE_URL],
   };

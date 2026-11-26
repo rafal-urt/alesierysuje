@@ -118,7 +118,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "Ile kosztuje live painting w Polsce" },
       {
         type: "p",
-        text: "Rynkowe widełki dla malowania gości na żywo to obecnie mniej więcej **1 900-5 700 zł**, a decydują o nich cztery rzeczy: technika (ołówek jest tańszy od akwareli), liczba prac, doświadczenie artysty i dojazd. Usługi z jednym dużym obrazem sceny wyceniane są osobno i zwykle wyżej. U mnie pakiety weselne zaczynają się **od 4 000 zł**, eventowe dla firm **od 4 500 zł** (z umową i fakturą VAT) - wszystkie kwoty są jawne w [cenniku](/cennik), a na czynniki rozkładam je we wpisie [ile kosztuje malowanie na żywo na weselu](/blog/ile-kosztuje-malowanie-na-zywo-na-weselu).",
+        text: "Rynkowe widełki dla malowania gości na żywo to obecnie mniej więcej **1 900-5 700 zł**, a decydują o nich cztery rzeczy: technika (ołówek jest tańszy od akwareli), liczba prac, doświadczenie artysty i dojazd. Usługi z jednym dużym obrazem sceny wyceniane są osobno i zwykle wyżej. U mnie pakiety weselne zaczynają się **od 4 000 zł**, eventowe dla firm **od 4 500 zł** (z umową i fakturą) - wszystkie kwoty są jawne w [cenniku](/cennik), a na czynniki rozkładam je we wpisie [ile kosztuje malowanie na żywo na weselu](/blog/ile-kosztuje-malowanie-na-zywo-na-weselu).",
       },
       { type: "h2", text: "Na jakie okazje sprawdza się live art" },
       {
@@ -379,7 +379,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "1. Malowanie gości na żywo (live painting)" },
       {
         type: "p",
-        text: "Moja działka, więc znam liczby z pierwszej ręki: podczas wydarzenia maluję **akwarelowe portrety gości** - 20-30 prac na żywo, każda trafia do rąk uczestnika. Dla organizatora to trzy efekty naraz: atrakcja, przy której zawsze stoi grupka ludzi; **pamiątka z logo wydarzenia**, bo papier przygotowuję pod branding; i najbardziej fotogeniczny kącik na sali - materiał do relacji robi się sam. Pakiety eventowe od **4 500 zł**, z umową i fakturą VAT. Malowałam m.in. na evencie modowym, 40-leciu firmy i całodniowej konferencji - szczegóły i realizacje na stronie o [malowaniu na żywo na eventach](/malowanie-na-zywo-eventy).",
+        text: "Moja działka, więc znam liczby z pierwszej ręki: podczas wydarzenia maluję **akwarelowe portrety gości** - 20-30 prac na żywo, każda trafia do rąk uczestnika. Dla organizatora to trzy efekty naraz: atrakcja, przy której zawsze stoi grupka ludzi; **pamiątka z logo wydarzenia**, bo papier przygotowuję pod branding; i najbardziej fotogeniczny kącik na sali - materiał do relacji robi się sam. Pakiety eventowe od **4 500 zł**, z umową i fakturą. Malowałam m.in. na evencie modowym, 40-leciu firmy i całodniowej konferencji - szczegóły i realizacje na stronie o [malowaniu na żywo na eventach](/malowanie-na-zywo-eventy).",
       },
       { type: "h2", text: "2. Silent disco - zwykle 2 000-4 000 zł" },
       {
@@ -457,7 +457,7 @@ export const POSTS: Post[] = [
         items: [
           "**Okrągłe urodziny: 40, 50, 60** - eleganckie przyjęcia w gronie rodziny i przyjaciół, gdzie na ścianie jubilata zostaje potem seria portretów najbliższych",
           "**Kameralne przyjęcia w restauracji** - uroczysta kolacja na kilkanaście-kilkadziesiąt osób, na której kącik live art gra rolę głównej atrakcji wieczoru",
-          "**Jubileusze firmowe** - malowałam m.in. na 40-leciu firmy; dla wydarzeń biznesowych mam osobne [pakiety eventowe](/malowanie-na-zywo-eventy) z fakturą VAT",
+          "**Jubileusze firmowe** - malowałam m.in. na 40-leciu firmy; dla wydarzeń biznesowych mam osobne [pakiety eventowe](/malowanie-na-zywo-eventy) z fakturą",
         ],
       },
       { type: "h2", text: "Portret jubilata" },
@@ -470,7 +470,7 @@ export const POSTS: Post[] = [
         type: "ul",
         items: [
           "**Przyjęcia prywatne** (okrągłe urodziny, rocznice) rozliczam jak wesela: pakiety **od 4 000 zł** - Kameralny to 6 godzin malowania i 20 ilustracji na żywo dla przyjęć do 60 gości",
-          "**Jubileusze firmowe** to pakiety eventowe **od 4 500 zł** - z umową i fakturą VAT",
+          "**Jubileusze firmowe** to pakiety eventowe **od 4 500 zł** - z umową i fakturą",
           "**Każda ilustracja ponad pakiet - 100 zł**; czego nie zdążę namalować na żywo, dokańczam w pracowni i dosyłam po przyjęciu",
         ],
       },

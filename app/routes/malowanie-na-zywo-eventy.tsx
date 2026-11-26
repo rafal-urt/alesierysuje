@@ -42,7 +42,7 @@ export function meta({}: Route.MetaArgs) {
   return pageMeta({
     title: "Malowanie na żywo na eventach - live art | alesierysuje",
     description:
-      "Live art na event firmowy: akwarelowe portrety gości na papierze pod branding. Pakiety od 4 500 zł, faktura VAT. Zapytaj o termin.",
+      "Live art na event firmowy: akwarelowe portrety gości na papierze pod branding. Pakiety od 4 500 zł, faktura. Zapytaj o termin.",
     path: "/malowanie-na-zywo-eventy",
     ogImage: "/og/eventy.png",
   });
@@ -62,8 +62,8 @@ const FAQ_ITEMS = [
     a: "Tak - papier przygotowuję indywidualnie pod identyfikację wydarzenia: logo, kolory, motyw przewodni. Logo trafia więc na coś, co goście wieszają w domach, zamiast schować do szuflady.",
   },
   {
-    q: "Czy wystawiacie fakturę VAT?",
-    a: "Tak - faktura VAT i umowa to standard. Po Waszej stronie jest jedna osoba kontaktowa, po mojej też: wszystko domykamy mailowo, bez łańcuszków.",
+    q: "Czy wystawiacie fakturę?",
+    a: "Tak - faktura i umowa to standard. Korzystam ze zwolnienia z VAT, więc kwota z cennika jest kwotą końcową, bez doliczonego podatku. Po Waszej stronie jest jedna osoba kontaktowa, po mojej też: wszystko domykamy mailowo, bez łańcuszków.",
   },
   {
     q: "Nasz event trwa krócej albo dłużej niż standard - co wtedy?",
@@ -115,7 +115,7 @@ export default function LivePaintingEventy({ loaderData }: Route.ComponentProps)
               Seria akwarelowych portretów gości malowanych w trakcie wydarzenia - od 20 do 40
               ilustracji A5 na papierze przygotowanym pod branding eventu. Goście wpadają do kącika
               live art na szybkie zdjęcie, wracają do rozmów, a wychodzą z pamiątką, która ląduje
-              na lodówce, nie w koszu przy wyjściu. Faktura VAT, umowa, jedna osoba kontaktowa.
+              na lodówce, nie w koszu przy wyjściu. Faktura, umowa, jedna osoba kontaktowa.
             </p>
             <div className="hero-cta soak d3">
               <Link className="btn" to={inquiryHref()}>
@@ -188,7 +188,7 @@ export default function LivePaintingEventy({ loaderData }: Route.ComponentProps)
               <h3>Ustalenia</h3>
               <p>
                 Papier pod branding, kolorystyka, godziny i miejsce kącika - wszystko domykamy
-                mailowo. Umowa i faktura VAT w standardzie.
+                mailowo. Umowa i faktura w standardzie.
               </p>
             </div>
             <div className="tl soak d2">
@@ -252,7 +252,7 @@ export default function LivePaintingEventy({ loaderData }: Route.ComponentProps)
           <div className="sec-head soak">
             <div className="eyebrow">Pakiety</div>
             <h2>Trzy pakiety, jawne stawki</h2>
-            <p>Każdy z kącikiem live art, fakturą VAT i umową - bez "napisz po wycenę".</p>
+            <p>Każdy z kącikiem live art, fakturą i umową - bez "napisz po wycenę".</p>
           </div>
           <div className="soak d1">
             <PackagesAccordion packages={EVENT_PACKAGES} prices={prices} palette="e" eventTypeParam="event-firmowy" />
