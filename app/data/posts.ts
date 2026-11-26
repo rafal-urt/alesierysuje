@@ -379,7 +379,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "1. Malowanie gości na żywo (live painting)" },
       {
         type: "p",
-        text: "Moja działka, więc znam liczby z pierwszej ręki: podczas wydarzenia maluję **akwarelowe portrety gości** - 15-30 prac na żywo, każda trafia do rąk uczestnika. Dla organizatora to trzy efekty naraz: atrakcja, przy której zawsze stoi grupka ludzi; **pamiątka z logo wydarzenia**, bo papier przygotowuję pod branding; i najbardziej fotogeniczny kącik na sali - materiał do relacji robi się sam. Pakiety eventowe od **4 500 zł**, z umową i fakturą VAT. Malowałam m.in. na evencie modowym, 40-leciu firmy i całodniowej konferencji - szczegóły i realizacje na stronie o [malowaniu na żywo na eventach](/malowanie-na-zywo-eventy).",
+        text: "Moja działka, więc znam liczby z pierwszej ręki: podczas wydarzenia maluję **akwarelowe portrety gości** - 20-30 prac na żywo, każda trafia do rąk uczestnika. Dla organizatora to trzy efekty naraz: atrakcja, przy której zawsze stoi grupka ludzi; **pamiątka z logo wydarzenia**, bo papier przygotowuję pod branding; i najbardziej fotogeniczny kącik na sali - materiał do relacji robi się sam. Pakiety eventowe od **4 500 zł**, z umową i fakturą VAT. Malowałam m.in. na evencie modowym, 40-leciu firmy i całodniowej konferencji - szczegóły i realizacje na stronie o [malowaniu na żywo na eventach](/malowanie-na-zywo-eventy).",
       },
       { type: "h2", text: "2. Silent disco - zwykle 2 000-4 000 zł" },
       {
